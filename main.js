@@ -9,7 +9,7 @@
   var CONFIG = {
     weddingDate: new Date(2000, 11, 13, 0, 0, 0), // 13 December 2000 (months are 0-based)
     // To use your own song instead of the generated ambient score, put an
-    // .mp3 in assets/audio/ and write its path here, e.g. 'assets/audio/our-song.mp3'
+    // .mp3 in assets/audio/ and write its path here, e.g. 'our-song.mp3'
     musicFile: ''
   };
 
